@@ -1,0 +1,2 @@
+# Onkraj
+Podatkovne baze - projekt
